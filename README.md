@@ -14,7 +14,7 @@ The repositories here are my own labs. Each README says what works today and wha
 |---|---|---|
 | [14-kubernetes-lab](https://github.com/Rodrick01/14-kubernetes-lab) | A Kubernetes cluster built by hand: kubeadm, containerd and Cilium | In progress |
 | [06-ixp-bgp-peering](https://github.com/Rodrick01/06-ixp-bgp-peering) | An IXP lab for Containerlab: a GoBGP route server with FRR and GoBGP members | Works: CI deploys it and checks sessions, routes and a failover |
-| [08-ipfix-telemetry-collector](https://github.com/Rodrick01/08-ipfix-telemetry-collector) | An IPFIX flow collector in Go, with Prometheus metrics | Works, with tests and fuzzing |
+| [08-ipfix-telemetry-collector](https://github.com/Rodrick01/08-ipfix-telemetry-collector) | An IPFIX flow collector in Go: it decodes flows, applies the sampling rate and exposes Prometheus metrics | Works: CI runs it against softflowd, a real exporter |
 | [01-nre-orchestrator](https://github.com/Rodrick01/01-nre-orchestrator) | A NetBox-driven reconciler that configures Nokia SR Linux over gNMI | Works: CI checks it end to end on four routers |
 | [ai-consensus-gateway](https://github.com/Rodrick01/ai-consensus-gateway) | A gateway where one LLM drafts an answer and another reviews it | Works, with tests |
 
